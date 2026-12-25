@@ -25,8 +25,9 @@ cannot be silently rewritten.
 sister repositories — was rewritten to strip the `Co-Authored-By: Claude` trailers,
 which linked to Anthropic's own GitHub account (`github.com/claude`) and credited it
 as a repository contributor. Only commit messages were changed; every file tree is
-byte-identical, so no work was altered. Going forward, AI assistance is disclosed with
-an instrumental `Generated-with:` trailer, and the human remains the sole recorded
-author and answerable party.
+byte-identical, so no work was altered.
+
+The work is done with the help of Anthropic's Claude, and Jérôme Vogel answers for
+all of it.
 
 © Jérôme Vogel —<jerome.vogel@gmail.com>
